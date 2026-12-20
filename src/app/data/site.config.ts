@@ -1,16 +1,16 @@
 export const SITE = {
   name: 'Kannaki Journeys',
-  tagline: "Discover God's Own Country",
-  whatsapp: '917736331483',
-  phoneDisplay: '+91 98765 43210',
-  email: 'hello@keralatrails.example',
-  instagram: 'https://www.instagram.com/your_instagram_handle',
-  facebook: 'https://www.facebook.com/your_page',
-  youtube: 'https://www.youtube.com/@your_channel',
-  address: 'MG Road, Kochi, Kerala 682016',
-  hours: 'Mon - Sat: 9:00 AM - 8:00 PM'
+  tagline: "Every destination has a story-let's find yours",
+  whatsapp: '919809483298',
+  phoneDisplay: '+91 98094 83298',
+  email: 'Kannakijourneys@gmail.com',
+  instagram: 'https://www.instagram.com/kannakijourneys?evlk=MTJ5azQzNXNoaDNwaA==',
+  facebook: 'https://www.facebook.com',
+  youtube: 'https://www.youtube.com',
+  address: 'Nettayam, Thiruvananthapuram, Kerala 695013',
+  hours: 'Mon - Sat: 9:00 AM - 9:00 PM'
 };
 
-export function whatsappLink(message = 'Hi! I would like to know about Kerala tour packages.'): string {
+export function whatsappLink(message = 'Hi! I would like to know about Kannaki Journeys.'): string {
   return `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}`;
 }

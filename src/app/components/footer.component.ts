@@ -7,7 +7,7 @@ import { SITE } from '../data/site.config';
   template: `
     <footer class="footer">
       <div class="container foot">
-        <span>🌴 {{ site.name }} &copy; {{ year }}. All rights reserved.</span>
+        <span> <img src="assets/logo/logo.png" alt="" class="logo-img" /> {{ site.name }} &copy; {{ year }}. All rights reserved.</span>
         <span class="links">
           <a [href]="site.instagram" target="_blank" rel="noopener">Instagram</a>
           <a [href]="site.facebook" target="_blank" rel="noopener">Facebook</a>

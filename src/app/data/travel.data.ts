@@ -64,9 +64,6 @@ export const PACKAGES: TravelPackage[] = [
 ];
 
 export const FEATURES = [
-  { icon: '🚗', title: 'Private Cabs', text: 'Clean AC vehicles with experienced local drivers.' },
-  { icon: '🏨', title: 'Handpicked Stays', text: 'Resorts, homestays and houseboats checked by us.' },
-  { icon: '🧭', title: 'Local Guides', text: 'Know the hidden spots beyond the tourist crowd.' },
   { icon: '💰', title: 'Fair Pricing', text: 'Clear prices with no hidden charges.' },
   { icon: '📞', title: '24/7 Support', text: 'Reach us on WhatsApp anytime during your trip.' },
   { icon: '🛠️', title: 'Custom Plans', text: 'Family, honeymoon, group or solo - we tailor it.' }
