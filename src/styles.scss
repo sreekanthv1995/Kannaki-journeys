@@ -209,7 +209,7 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; 
   .burger { display: block; }
   .nav nav {
     position: absolute; top: 72px; left: -4%; right: -4%; display: none;
-    flex-direction: column; gap: 18px; padding: 22px; background: rgb(5, 62, 190);
+    flex-direction: column; gap: 18px; padding: 22px; background:var(--header-blue);
     &.open { display: flex; }
   }
   .contact-grid { grid-template-columns: 1fr; gap: 36px; }
