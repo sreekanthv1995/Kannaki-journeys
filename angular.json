@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "kerala-travels": {
+    "kannaki-journeys": {
       "projectType": "application",
       "root": "",
       "sourceRoot": "src",
@@ -12,7 +12,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/kerala-travels",
+            "outputPath": "dist/kannaki-journeys",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": ["zone.js"],
@@ -43,8 +43,8 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
-            "production": { "buildTarget": "kerala-travels:build:production" },
-            "development": { "buildTarget": "kerala-travels:build:development" }
+            "production": { "buildTarget": "kannaki-journeys:build:production" },
+            "development": { "buildTarget": "kannaki-journeys:build:development" }
           },
           "defaultConfiguration": "development"
         }

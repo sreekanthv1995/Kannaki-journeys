@@ -7,9 +7,9 @@ Requires Node 18.19+ (or 20+).
 
     npm install
     npm start          # http://localhost:4200
-    npm run build      # output in dist/kerala-travels/browser
+    npm run build      # output in dist/kannaki-journeys/browser
 
-Deploy the `dist/kerala-travels/browser` folder to any static host
+Deploy the `dist/kannaki-journeys/browser` folder to any static host
 (Netlify, GitHub Pages, Firebase Hosting, Nginx, or inside Spring Boot's `src/main/resources/static`).
 
 ## 2. Put in your details
