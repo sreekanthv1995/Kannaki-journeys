@@ -19,11 +19,10 @@ import { SITE, whatsappLink } from '../data/site.config';
         <p class="eyebrow">Kannaki Journeys Tour & Travels</p>
         <h1>{{ site.tagline }}</h1>
         <p class="lead">
-          Misty hills, emerald backwaters, golden beaches. Custom Kerala trips
+          Misty hills, emerald backwaters, golden beaches. Custom Trips
           with comfortable stays, private cabs and friendly local guides.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="#packages">View Packages</a>
           <a class="btn btn-outline" [href]="wa" target="_blank" rel="noopener">Chat on WhatsApp</a>
         </div>
         <ul class="hero-stats">
@@ -79,6 +78,7 @@ export class HeroComponent implements OnInit, OnDestroy {
 
   // Put these files in the assets/images folder
   slides = [
+    'assets/images/hero-6.jpg',
     'assets/images/hero-4.jpg',
     'assets/images/hero-5.jpg',
     'assets/images/hero-2.jpg',

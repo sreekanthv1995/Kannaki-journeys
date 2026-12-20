@@ -11,7 +11,7 @@ import { SITE, whatsappLink } from '../data/site.config';
       <div class="container contact-grid">
         <div>
           <p class="eyebrow">Contact</p>
-          <h2 class="light">Plan Your Kerala Trip</h2>
+          <h2 class="light">Plan Your Trip</h2>
           <p class="sub light">
             Send us your dates and we will reply with a free custom plan.
           </p>

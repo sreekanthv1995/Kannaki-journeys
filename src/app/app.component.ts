@@ -20,9 +20,9 @@ import { WhatsappFloatComponent } from './components/whatsapp-float.component';
     <app-header />
     <main>
       <app-hero />
-      <app-destinations />
       <app-fleet/>
       <app-about />
+      <app-destinations />
       <app-contact />
     </main>
     <app-footer />

@@ -14,7 +14,6 @@ import { SITE } from '../data/site.config';
         <span class="links">
           <a [href]="site.instagram" target="_blank" rel="noopener">Instagram</a>
           <a [href]="site.facebook" target="_blank" rel="noopener">Facebook</a>
-          <a [href]="site.youtube" target="_blank" rel="noopener">YouTube</a>
         </span>
       </div>
     </footer>

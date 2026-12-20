@@ -9,7 +9,7 @@
   --gold-dark: #d99a1c;
   --text: #20322a;
   --muted: #5d7066;
-  --header-blue: linear-gradient(150deg, #03104a, #031023 50%, #145a32); color: #fff;
+  --header-blue: linear-gradient(150deg, #041405, #031023 50%, #145a32); color: #fff;
   --radius: 18px;
   --shadow: 0 10px 30px rgba(11, 61, 46, 0.12);
 }
@@ -134,7 +134,7 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; 
 }
 
 /* ---------- Contact (all text white, form card stays dark text) ---------- */
-.contact { background: linear-gradient(150deg, #03104a, #031023 50%, #145a32); color: #fff; }
+.contact { background: linear-gradient(150deg, #041405, #031023 50%, #145a32); color: #fff; }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
 .contact h2.light { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 10px; color: #fff; }
 .contact .eyebrow { color: #fff; }
@@ -164,12 +164,28 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; 
 
 /* ---------- Footer (all text white) ---------- */
 .footer {
-  background: #03012b; color: #fff; padding: 22px 0; font-size: .88rem;
+  background: #060f03; color: #fff; padding: 22px 0; font-size: .88rem;
   .foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .links { display: flex; gap: 18px; a:hover { color: var(--gold); } }
 }
 .foot-brand { display: flex; align-items: center; gap: 12px; }
 .footer .logo-img { height: 40px; }
+
+/* ---------- Temple tours ---------- */
+.temple {
+  margin-top: 56px; padding: 34px; background: #fff; border-radius: var(--radius);
+  box-shadow: var(--shadow); border-left: 6px solid var(--gold);
+}
+.temple-head { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 26px;
+  h3 { font-size: clamp(1.4rem, 3vw, 1.9rem); color: var(--green-900); margin-bottom: 6px; }
+  p { color: var(--muted); } }
+.temple-icon { font-size: 2.6rem; line-height: 1; }
+.temple-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+  h4 { font-family: 'Playfair Display', serif; color: var(--green-800); font-size: 1.1rem; margin-bottom: 4px; } }
+.temple-cta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 26px; padding-top: 22px; border-top: 1px dashed #cfe3d3;
+  span { color: var(--muted); font-size: .9rem; } }
+
+
 
 /* ---------- Floating buttons ---------- */
 .float-stack { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: flex; flex-direction: column; gap: 12px; }
@@ -208,4 +224,9 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; 
   .logo-img { height: 40px; }
   .brand-top { font-size: 1.15rem; letter-spacing: 2px; }
   .brand-bottom { font-size: 1.35rem; }
+}
+@media (max-width: 820px) {
+  .temple-grid { grid-template-columns: 1fr; gap: 18px; }
+  .temple { padding: 22px; }
+  .temple-head { flex-direction: column; gap: 8px; }
 }
