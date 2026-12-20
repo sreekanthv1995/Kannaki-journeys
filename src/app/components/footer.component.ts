@@ -7,7 +7,10 @@ import { SITE } from '../data/site.config';
   template: `
     <footer class="footer">
       <div class="container foot">
-        <span> <img src="assets/logo/logo.png" alt="" class="logo-img" /> {{ site.name }} &copy; {{ year }}. All rights reserved.</span>
+        <div class="foot-brand">
+          <img src="assets/logo/logo.png" alt="Kannaki Journeys logo" class="logo-img" />
+          <span>Kannaki Journeys &copy; {{ year }}. All rights reserved.</span>
+        </div>
         <span class="links">
           <a [href]="site.instagram" target="_blank" rel="noopener">Instagram</a>
           <a [href]="site.facebook" target="_blank" rel="noopener">Facebook</a>

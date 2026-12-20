@@ -25,7 +25,7 @@ export const DESTINATIONS: Destination[] = [
   { name: 'Munnar', tag: 'Hills & Tea Gardens', image: 'munnar.jpg',
     description: 'Endless rolling tea estates, misty mornings and cool mountain air.',
     bestTime: 'Sep - Mar', gradient: 'linear-gradient(135deg,#1b5e20,#81c784)' },
-  { name: 'Alleppey', tag: 'Backwaters & Houseboats', image: 'alleppey.jpg',
+  { name: 'Alappuzha', tag: 'Backwaters & Houseboats', image: 'alleppey.jpg',
     description: 'Cruise calm green canals on a traditional kettuvallam houseboat.',
     bestTime: 'Oct - Feb', gradient: 'linear-gradient(135deg,#00695c,#80cbc4)' },
   { name: 'Thekkady', tag: 'Wildlife & Spices', image: 'thekkady.jpg',
@@ -48,20 +48,6 @@ export const DESTINATIONS: Destination[] = [
     bestTime: 'Jun - Dec', gradient: 'linear-gradient(135deg,#388e3c,#a5d6a7)' }
 ];
 
-export const PACKAGES: TravelPackage[] = [
-  { title: 'Kerala Classic', days: '5 Days / 4 Nights', price: '₹ 14,999', image: 'package-classic.jpg',
-    gradient: 'linear-gradient(135deg,#2e7d32,#a5d6a7)',
-    route: 'Kochi - Munnar - Thekkady - Alleppey',
-    highlights: ['Hotel stay with breakfast', 'AC private cab', 'Houseboat lunch', 'Tea museum & spice garden'] },
-  { title: 'Backwater Bliss', days: '3 Days / 2 Nights', price: '₹ 9,499', image: 'package-backwater.jpg',
-    gradient: 'linear-gradient(135deg,#00695c,#80cbc4)',
-    route: 'Kochi - Alleppey - Kumarakom', featured: true,
-    highlights: ['Overnight AC houseboat', 'All meals on board', 'Village canoe ride', 'Airport / station pickup'] },
-  { title: 'Hills & Beaches', days: '7 Days / 6 Nights', price: '₹ 24,999', image: 'package-hills.jpg',
-    gradient: 'linear-gradient(135deg,#1b5e20,#4db6ac)',
-    route: 'Munnar - Thekkady - Alleppey - Kovalam',
-    highlights: ['Premium resorts', 'Private cab + driver', 'Ayurvedic massage', 'Sightseeing with guide'] }
-];
 
 export const FEATURES = [
   { icon: '💰', title: 'Fair Pricing', text: 'Clear prices with no hidden charges.' },
