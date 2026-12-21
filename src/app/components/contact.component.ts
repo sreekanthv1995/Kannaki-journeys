@@ -78,6 +78,18 @@ import { SITE, whatsappLink } from '../data/site.config';
               >
             }
           </label>
+          <label>Vehicle Needed
+  <select name="vehicle" [(ngModel)]="model.vehicle">
+    <option value="">Not sure, please suggest</option>
+    @for (g of vehicleGroups; track g.label) {
+      <optgroup [label]="g.label">
+        @for (o of g.options; track o) {
+          <option [value]="o">{{ o }}</option>
+        }
+      </optgroup>
+    }
+  </select>
+</label>
           <div class="row">
             <label
               >Travel Date
@@ -113,13 +125,28 @@ import { SITE, whatsappLink } from '../data/site.config';
 export class ContactComponent {
   site = SITE;
   wa = whatsappLink();
-  model = { name: '', phone: '', date: '', pax: 2, msg: '' };
+  model = { name: '', phone: '', vehicle: '', date: '', pax: 2, msg: '' };
+
+  vehicleGroups = [
+    { label: 'Cars', options: ['Car - 4 Seater', 'Car - 7 Seater'] },
+    { label: 'Tempo Traveller', options: [
+        'Tempo Traveller - 12 Seater', 'Tempo Traveller - 14 Seater',
+        'Tempo Traveller - 17 Seater', 'Tempo Traveller - 19 Seater'] },
+    { label: 'Urbania', options: [
+        'Urbania - 12 Seater', 'Urbania - 14 Seater', 'Urbania - 16 Seater'] },
+    { label: 'Mini Bus', options: ['Mini Bus - 23 Seater', 'Mini Bus - 33 Seater'] },
+    { label: 'Bus', options: ['Bus - 40 Seater', 'Bus - 45 Seater', 'Bus - 49 Seater'] }
+  ];
 
   send() {
     const m = this.model;
     const text =
-      `Hi, I am ${m.name}.\nPhone: +91 ${m.phone}\nTravel date: ${m.date || 'Not decided'}\n` +
-      `Travellers: ${m.pax}\nMessage: ${m.msg || '-'}`;
+      `Hi, I am ${m.name}.\n` +
+      `Phone: +91 ${m.phone}\n` +
+      `Vehicle: ${m.vehicle || 'Not sure, please suggest'}\n` +
+      `Travel date: ${m.date || 'Not decided'}\n` +
+      `Travellers: ${m.pax}\n` +
+      `Message: ${m.msg || '-'}`;
     window.open(whatsappLink(text), '_blank', 'noopener');
   }
 }

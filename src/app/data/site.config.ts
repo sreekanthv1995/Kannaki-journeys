@@ -8,7 +8,7 @@ export const SITE = {
   facebook: 'https://www.facebook.com/share/1FM8c1yLMM/',
   youtube: 'https://www.youtube.com',
   address: 'Nettayam, Thiruvananthapuram, Kerala 695013',
-  hours: 'Mon - Sat: 9:00 AM - 9:00 PM'
+  hours:  'Open 24/7',
 };
 
 export function whatsappLink(message = 'Hi! I would like to know about Kannaki Journeys.'): string {
