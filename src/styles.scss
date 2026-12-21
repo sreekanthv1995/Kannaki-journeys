@@ -185,12 +185,53 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; 
 .temple-cta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 26px; padding-top: 22px; border-top: 1px dashed #cfe3d3;
   span { color: var(--muted); font-size: .9rem; } }
 
-select {
-  width: 100%; margin-top: 4px; padding: 11px 14px;
-  border: 1.5px solid #cfe3d3; border-radius: 10px;
-  font-family: inherit; font-size: .95rem; background: #fff;
-  &:focus { outline: none; border-color: var(--green-600); box-shadow: 0 0 0 3px rgba(46,139,87,.15); }
+// select {
+//   width: 100%; margin-top: 4px; padding: 11px 14px;
+//   border: 1.5px solid #cfe3d3; border-radius: 10px;
+//   font-family: inherit; font-size: .95rem; background: #fff;
+//   &:focus { outline: none; border-color: var(--green-600); box-shadow: 0 0 0 3px rgba(46,139,87,.15); }
+// }
+.vehicle-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
+
+.field-label {
+  font-size: .88rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 1px solid #d8e7da;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: .82rem;
+  font-weight: 400;
+  line-height: 1.4;
+  background: #fff;
+  color: #444;
+
+  input[type="radio"] {
+    accent-color: var(--green-600);
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  &:has(input:checked) {
+    border-color: var(--green-600);
+    background: #f4faf5;
+  }
+}
+
+
 .topbar {
   background: var(--gold);
   color: #1d1d1d;
@@ -247,4 +288,9 @@ select {
 }
 @media (max-width: 600px) {
   .topbar { font-size: .72rem; padding: 7px 10px; }
+}
+@media (max-width: 600px) {
+  .radio-list {
+    grid-template-columns: 1fr;
+  }
 }
